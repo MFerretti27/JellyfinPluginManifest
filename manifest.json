@@ -1,0 +1,221 @@
+[
+  {
+    "guid": "8c6f0a52-3b5e-4d8a-9a3e-6a1f2b7c4d10",
+    "name": "HomeFusion",
+    "description": "Adds configurable Genres, Ratings, Release Date and Collections rows to the Jellyfin Web home screen. Report issues or recommend improvements on <a href=\"https://github.com/MFerretti27/HomeFusion/issues\">GitHub</a>. <br><br>Other recommended plugins: <a href=\"https://github.com/MFerretti27/StudioHubs\">StudioHubs</a>, <a href=\"https://github.com/MFerretti27/DailySpotlight\">DailySpotlight</a>, and <a href=\"https://github.com/MFerretti27/JellyfinEnhancedSearch\">Jellyfin Enhanced Search</a>.",
+    "overview": "Browse your library by genre, rating and release date from Home.",
+    "owner": "MFerretti27",
+    "category": "General",
+    "imageUrl": "https://github.com/MFerretti27/HomeFusion/releases/download/v1.0.4/homefusion.png",
+    "versions": [
+      {
+        "version": "1.0.4.0",
+        "changelog": "HomeFusion 1.0.4.\n\n[View release on GitHub](https://github.com/MFerretti27/HomeFusion/releases/tag/v1.0.4)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/HomeFusion/releases/download/v1.0.4/HomeFusion_1.0.4.zip",
+        "checksum": "315ba87e8115088a9a0ff440cf01d955",
+        "timestamp": "2026-11-15T23:25:37.468Z"
+      },
+      {
+        "version": "1.0.3.0",
+        "changelog": "HomeFusion 1.0.3.\n\n[View release on GitHub](https://github.com/MFerretti27/HomeFusion/releases/tag/v1.0.3)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/HomeFusion/releases/download/v1.0.3/HomeFusion_1.0.3.zip",
+        "checksum": "c99d4007e7289f9672cbf96007296d55",
+        "timestamp": "2026-11-13T00:17:13.569Z"
+      },
+      {
+        "version": "1.0.2.0",
+        "changelog": "HomeFusion 1.0.2.\n\n[View release on GitHub](https://github.com/MFerretti27/HomeFusion/releases/tag/v1.0.2)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/HomeFusion/releases/download/v1.0.2/HomeFusion_1.0.2.zip",
+        "checksum": "1cf7975f15f681f621c373bc20b01438",
+        "timestamp": "2026-11-12T23:58:37.921Z"
+      },
+      {
+        "version": "1.0.1.0",
+        "changelog": "HomeFusion 1.0.1. See https://github.com/MFerretti27/HomeFusion/releases/tag/v1.0.1 for release notes and setup instructions.\n\n[View release on GitHub](https://github.com/MFerretti27/HomeFusion/releases/tag/v1.0.1)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/HomeFusion/releases/download/v1.0.1/HomeFusion_1.0.1.zip",
+        "checksum": "3256a243f63c988cc0e045022442b894",
+        "timestamp": "2026-11-12T22:09:57.052Z"
+      },
+      {
+        "version": "1.0.0.0",
+        "changelog": "HomeFusion 1.0.0. See https://github.com/MFerretti27/HomeFusion/releases/tag/v1.0.0 for release notes and setup instructions.\n\n[View release on GitHub](https://github.com/MFerretti27/HomeFusion/releases/tag/v1.0.0)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/HomeFusion/releases/download/v1.0.0/HomeFusion_1.0.0.zip",
+        "checksum": "25038499a5277205850873968c9cbef0",
+        "timestamp": "2026-11-11T03:18:59.867Z"
+      }
+    ]
+  },
+  {
+    "guid": "8ab79914-1be0-4f4a-92aa-25ecf5ecad16",
+    "name": "Studio Hubs",
+    "description": "Adds a configurable studio hubs row with admin-managed global studio visibility and order.",
+    "overview": "Standalone studio hubs feature for Jellyfin home screen.",
+    "owner": "MFerretti27",
+    "category": "General",
+    "imageUrl": "https://raw.githubusercontent.com/MFerretti27/StudioHubs/main/Resources/studiohubs/StudioHubs.png",
+    "versions": [
+      {
+        "version": "1.0.13.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.13.0/v1.0.13.0.zip",
+        "checksum": "e8b65930cd25890b845a7ed08c9d746f",
+        "timestamp": "2026-11-10T03:32:54Z"
+      },
+      {
+        "version": "1.0.12.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.12.0/v1.0.12.0.zip",
+        "checksum": "7e2a6123b57248693fbd83ee95b2148a",
+        "timestamp": "2026-11-09T00:32:54Z"
+      },
+      {
+        "version": "1.0.11.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.11.0/v1.0.11.0.zip",
+        "checksum": "f37842020538ff35c0584f19d589a5b1",
+        "timestamp": "2026-10-18T23:27:48Z"
+      },
+      {
+        "version": "1.0.10.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.10.0/v1.0.10.0.zip",
+        "checksum": "7a0ebe50dff77c167c3024c8117d3b5a",
+        "timestamp": "2026-09-24T02:21:12Z"
+      },
+      {
+        "version": "1.0.9.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.9.0/v1.0.9.0.zip",
+        "checksum": "e2c60bfcc1ae05e07b06f9990972f8f6",
+        "timestamp": "2026-09-20T14:57:57Z"
+      },
+      {
+        "version": "1.0.8.0",
+        "changelog": "Automated release",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.8.0/v1.0.8.0.zip",
+        "checksum": "117cea031a967aaaaca9f7d3953b6b32",
+        "timestamp": "2026-09-18T04:04:56Z"
+      },
+      {
+        "version": "1.0.7.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.7.0/v1.0.7.0.zip",
+        "checksum": "f3498a5a7f7ab157b7b15a28b1e96a1e",
+        "timestamp": "2026-09-01T00:44:50Z"
+      },
+      {
+        "version": "1.0.6.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.6.0/v1.0.6.0.zip",
+        "checksum": "3114ed9ffc46ffc5760c3e5545a0c84f",
+        "timestamp": "2026-06-08T00:39:31Z"
+      },
+      {
+        "version": "1.0.5.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.5.0/v1.0.5.0.zip",
+        "checksum": "ac028fb1e57a4b0325141f7be36b1419",
+        "timestamp": "2026-06-07T14:09:38Z"
+      },
+      {
+        "version": "1.0.4.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.4.0/v1.0.4.0.zip",
+        "checksum": "193a6d16b45bfafc2d7a591cdbf9811a",
+        "timestamp": "2026-06-04T02:25:14Z"
+      },
+      {
+        "version": "1.0.3.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.3.0/v1.0.3.0.zip",
+        "checksum": "7cac17a12f4cd22566f515df4c404557",
+        "timestamp": "2026-06-02T02:48:52Z"
+      },
+      {
+        "version": "1.0.2.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.2.0/v1.0.2.0.zip",
+        "checksum": "5d6ba91d01474ca5100050edb6dbe094",
+        "timestamp": "2026-05-08T02:45:13Z"
+      },
+      {
+        "version": "1.0.1.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.1.0/v1.0.1.0.zip",
+        "checksum": "1a927c6ec7495750ebb1d06d79d9b149",
+        "timestamp": "2026-05-04T02:16:03Z"
+      },
+      {
+        "version": "1.0.0.0",
+        "changelog": "Improvements and bug fixes. More info: [StudioHubs](https://github.com/MFerretti27/StudioHubs)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/StudioHubs/releases/download/v1.0.0.0/v1.0.0.0.zip",
+        "checksum": "daee7c840a4dcebbfd85f0c84fbd4a70",
+        "timestamp": "2026-04-28T02:00:36Z"
+      }
+    ]
+  },
+  {
+    "guid": "60f798d5-340e-47bc-b618-50a1a040d454",
+    "name": "DailySpotlight",
+    "description": "Daily movie and series picks from each user's accessible libraries. The home row is automatically injected into the legacy Jellyfin Web layout; native clients are not modified.",
+    "overview": "Rediscover your library with daily media picks.",
+    "owner": "MFerretti27",
+    "category": "General",
+    "imageUrl": "https://github.com/MFerretti27/DailySpotlight/releases/download/v1.0.1/dailyspotlight.png",
+    "versions": [
+      {
+        "version": "1.0.1.0",
+        "changelog": "DailySpotlight 1.0.1. See [https://github.com/MFerretti27/DailySpotlight/releases/tag/v1.0.1](https://github.com/MFerretti27/DailySpotlight/releases/tag/v1.0.1) for release notes and setup instructions.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/DailySpotlight/releases/download/v1.0.1/DailySpotlight_1.0.1.zip",
+        "checksum": "f0a97c3af97673a8ca8ab0a0d67f7e09",
+        "timestamp": "2026-11-10T22:23:35.453Z"
+      },
+      {
+        "version": "1.0.0.0",
+        "changelog": "DailySpotlight 1.0.0. See [https://github.com/MFerretti27/DailySpotlight/releases/tag/v1.0.0](https://github.com/MFerretti27/DailySpotlight/releases/tag/v1.0.0) for release notes and setup instructions.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/DailySpotlight/releases/download/v1.0.0/DailySpotlight_1.0.0.zip",
+        "checksum": "bc8893393ca8f94e2f57b48370ff3557",
+        "timestamp": "2026-11-07T17:09:21.340Z"
+      }
+    ]
+  },
+  {
+    "guid": "8e50e629-69b9-4cd0-9917-6716e0d78ca5",
+    "name": "Jellyfin Enhanced Search",
+    "overview": "Enhanced media search by title, genre, tag, actor and director.",
+    "description": "Adds configurable search filters and grouped results to Jellyfin Web. The plugin automatically injects the web client. Report issues or recommend improvements on <a href=\"https://github.com/MFerretti27/JellyfinEnhancedSearch/issues\">GitHub</a>. Other recommended plugins: <a href=\"https://github.com/MFerretti27/StudioHubs\">StudioHubs</a>, <a href=\"https://github.com/MFerretti27/DailySpotlight\">DailySpotlight</a>, and <a href=\"https://github.com/MFerretti27/HomeFusion\">HomeFusion</a>.",
+    "owner": "MFerretti27",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.1.0.0",
+        "changelog": "Jellyfin Enhanced Search 1.1.0. [Release notes and installation instructions](https://github.com/MFerretti27/JellyfinEnhancedSearch/releases/tag/v1.1.0).",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/JellyfinEnhancedSearch/releases/download/v1.1.0/JellyfinEnhancedSearch_1.1.0.zip",
+        "checksum": "f96996128bcec0406b8f9499cf59e40a",
+        "timestamp": "2026-12-16T22:20:30.711Z"
+      }
+    ]
+  }
+]
