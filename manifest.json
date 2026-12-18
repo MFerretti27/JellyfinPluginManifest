@@ -225,6 +225,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.1.2.0",
+        "changelog": "Jellyfin Enhanced Search 1.1.2. [Release notes and installation instructions](https://github.com/MFerretti27/JellyfinEnhancedSearch/releases/tag/v1.1.2).",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/MFerretti27/JellyfinEnhancedSearch/releases/download/v1.1.2/JellyfinEnhancedSearch_1.1.2.zip",
+        "checksum": "5df3b83bb6d9712d2d947a4e4f1bb39b",
+        "timestamp": "2026-12-18T05:59:26.948Z"
+      },
+      {
         "version": "1.1.1.0",
         "changelog": "Jellyfin Enhanced Search 1.1.1. [Release notes and installation instructions](https://github.com/MFerretti27/JellyfinEnhancedSearch/releases/tag/v1.1.1).",
         "targetAbi": "12.4.0.0",
