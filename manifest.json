@@ -2,7 +2,7 @@
   {
     "guid": "8c6f0a52-3b5e-4d8a-9a3e-6a1f2b7c4d10",
     "name": "HomeFusion",
-    "description": "Adds configurable Genres, Ratings, Release Date and Collections rows to the Jellyfin Web home screen. Report issues or recommend improvements on <a href=\"https://github.com/MFerretti27/HomeFusion/issues\">GitHub</a>. <br><br>Other recommended plugins: <a href=\"https://github.com/MFerretti27/StudioHubs\">StudioHubs</a>, <a href=\"https://github.com/MFerretti27/DailySpotlight\">DailySpotlight</a>, and <a href=\"https://github.com/MFerretti27/JellyfinEnhancedSearch\">Jellyfin Enhanced Search</a>.",
+    "description": "Adds configurable Genres, Ratings, Release Date and Collections rows to the Jellyfin Web home screen. Report issues or recommend improvements on https://github.com/MFerretti27/HomeFusion/issues",
     "overview": "Browse your library by genre, rating, release date and collection from Home.",
     "owner": "MFerretti27",
     "category": "General",
@@ -61,7 +61,7 @@
   {
     "guid": "8ab79914-1be0-4f4a-92aa-25ecf5ecad16",
     "name": "Studio Hubs",
-    "description": "Adds a configurable studio hubs row with admin-managed global studio visibility and order.",
+    "description": "Adds a configurable studio hubs row with admin-managed global studio visibility and order. Report issues or recommend improvements on https://github.com/MFerretti27/StudioHubs/issues",
     "overview": "Standalone studio hubs feature for Jellyfin home screen.",
     "owner": "MFerretti27",
     "category": "General",
@@ -192,7 +192,7 @@
   {
     "guid": "60f798d5-340e-47bc-b618-50a1a040d454",
     "name": "DailySpotlight",
-    "description": "Daily movie and series picks from each user's accessible libraries. The home row is automatically injected into the legacy Jellyfin Web layout; native clients are not modified.",
+    "description": "Daily movie and series picks from each user's accessible libraries. The home row is automatically injected into the legacy Jellyfin Web layout; native clients are not modified. Report issues or recommend improvements on https://github.com/MFerretti27/DailySpotlight/issues",
     "overview": "Rediscover your library with daily media picks.",
     "owner": "MFerretti27",
     "category": "General",
@@ -220,7 +220,7 @@
     "guid": "8e50e629-69b9-4cd0-9917-6716e0d78ca5",
     "name": "Jellyfin Enhanced Search",
     "overview": "Enhanced media search by title, genre, tag, actor and director.",
-    "description": "Adds configurable search filters and grouped results to Jellyfin Web. The plugin automatically injects the web client. Report issues or recommend improvements on <a href=\"https://github.com/MFerretti27/JellyfinEnhancedSearch/issues\">GitHub</a>. Other recommended plugins: <a href=\"https://github.com/MFerretti27/StudioHubs\">StudioHubs</a>, <a href=\"https://github.com/MFerretti27/DailySpotlight\">DailySpotlight</a>, and <a href=\"https://github.com/MFerretti27/HomeFusion\">HomeFusion</a>.",
+    "description": "Adds configurable search filters and grouped results to Jellyfin Web. Report issues or recommend improvements on https://github.com/MFerretti27/JellyfinEnhancedSearch/issues",
     "owner": "MFerretti27",
     "category": "General",
     "versions": [
