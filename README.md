@@ -16,5 +16,7 @@ The catalog currently includes:
 - [DailySpotlight](https://github.com/MFerretti27/DailySpotlight)
 - [Jellyfin Enhanced Search](https://github.com/MFerretti27/JellyfinEnhancedSearch)
 
-`manifest.json` combines the plugins' published release metadata. When a plugin
-publishes a new release, its entry must be updated here as well.
+`manifest.json` combines the plugins' published release metadata. The
+**Update plugin manifest** workflow checks the plugin repositories daily and
+adds published releases automatically. It can also be started manually from the
+repository's **Actions** tab.
